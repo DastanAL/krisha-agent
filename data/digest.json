@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:30:22.312Z",
+  "generatedAt": "2026-12-03T03:40:39.711Z",
   "topDeals": [
     {
       "id": "primary:mereke:1r:34m2",
@@ -23,7 +23,7 @@
       "postedAt": null,
       "code": "1085",
       "firstSeenAt": "2026-10-30T15:55:24.395Z",
-      "lastSeenAt": "2026-12-01T22:30:21.978Z"
+      "lastSeenAt": "2026-12-03T03:40:39.458Z"
     },
     {
       "id": "primary:mereke:1r:37m2",
@@ -47,7 +47,7 @@
       "postedAt": null,
       "code": "1086",
       "firstSeenAt": "2026-10-30T15:55:24.398Z",
-      "lastSeenAt": "2026-12-01T22:30:21.979Z"
+      "lastSeenAt": "2026-12-03T03:40:39.459Z"
     },
     {
       "id": "primary:river-city:1r:40m2",
@@ -71,7 +71,7 @@
       "postedAt": null,
       "code": "1247",
       "firstSeenAt": "2026-11-09T12:47:12.587Z",
-      "lastSeenAt": "2026-12-01T22:30:22.119Z"
+      "lastSeenAt": "2026-12-03T03:40:39.592Z"
     },
     {
       "id": "primary:satay:1r:45m2",
@@ -95,7 +95,7 @@
       "postedAt": null,
       "code": "1253",
       "firstSeenAt": "2026-11-11T11:52:26.256Z",
-      "lastSeenAt": "2026-12-01T22:30:21.968Z"
+      "lastSeenAt": "2026-12-03T03:40:39.447Z"
     },
     {
       "id": "primary:aurus:2r:49m2",
@@ -119,35 +119,10 @@
       "postedAt": null,
       "code": "1209",
       "firstSeenAt": "2026-11-09T12:47:12.547Z",
-      "lastSeenAt": "2026-12-01T22:30:22.053Z"
+      "lastSeenAt": "2026-12-03T03:40:39.532Z"
     }
   ],
-  "newOnes": [
-    {
-      "id": "primary:бигвилль-dream-city-art:1r:30m2",
-      "market": "primary",
-      "source": "krisha",
-      "title": "Бигвилль Dream City. Art",
-      "url": "https://krisha.kz/complex/show/almaty/dreamcityart/",
-      "price": 29900000,
-      "pricePerM2": 983229,
-      "rooms": 1,
-      "areaM2": 30.41,
-      "floor": null,
-      "district": "Медеуский",
-      "address": "Алматы, Медеуский р-н, ул. ​Приканальная БАК, 99а",
-      "complexName": "Бигвилль Dream City. Art",
-      "developer": "BI Group Юг",
-      "handoverDate": "Первая очередь - IV квартал 2026 г.Вторая очередь - I квартал 2027 г.",
-      "housingClass": "комфорт",
-      "photos": [],
-      "description": null,
-      "postedAt": null,
-      "code": "1256",
-      "firstSeenAt": "2026-12-01T22:30:21.963Z",
-      "lastSeenAt": "2026-12-01T22:30:21.963Z"
-    }
-  ],
+  "newOnes": [],
   "priceDrops": [],
   "sourceFailures": []
 }
