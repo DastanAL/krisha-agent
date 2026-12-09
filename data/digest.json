@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T15:24:57.800Z",
+  "generatedAt": "2026-12-09T17:51:14.815Z",
   "topDeals": [
     {
       "id": "primary:mereke:1r:34m2",
@@ -16,14 +16,14 @@
       "address": "ул. Халиуллина, 196/17",
       "complexName": "ЖК Mereke",
       "developer": "Интерфинанс",
-      "handoverDate": "1 кв. 2026",
+      "handoverDate": "3 кв. 2026",
       "housingClass": "комфорт",
       "photos": [],
       "description": null,
       "postedAt": null,
       "code": "1085",
       "firstSeenAt": "2026-10-30T15:55:24.395Z",
-      "lastSeenAt": "2026-12-08T15:24:54.100Z"
+      "lastSeenAt": "2026-12-09T17:51:14.566Z"
     },
     {
       "id": "primary:mereke:1r:37m2",
@@ -40,14 +40,14 @@
       "address": "ул. Халиуллина, 196/17",
       "complexName": "ЖК Mereke",
       "developer": "Интерфинанс",
-      "handoverDate": "1 кв. 2026",
+      "handoverDate": "3 кв. 2026",
       "housingClass": "комфорт",
       "photos": [],
       "description": null,
       "postedAt": null,
       "code": "1086",
       "firstSeenAt": "2026-10-30T15:55:24.398Z",
-      "lastSeenAt": "2026-12-08T15:24:54.102Z"
+      "lastSeenAt": "2026-12-09T17:51:14.567Z"
     },
     {
       "id": "primary:river-city:1r:40m2",
@@ -71,7 +71,7 @@
       "postedAt": null,
       "code": "1247",
       "firstSeenAt": "2026-11-09T12:47:12.587Z",
-      "lastSeenAt": "2026-12-08T15:24:54.231Z"
+      "lastSeenAt": "2026-12-09T17:51:14.683Z"
     },
     {
       "id": "primary:satay:1r:45m2",
@@ -95,7 +95,7 @@
       "postedAt": null,
       "code": "1253",
       "firstSeenAt": "2026-11-11T11:52:26.256Z",
-      "lastSeenAt": "2026-12-08T15:24:54.088Z"
+      "lastSeenAt": "2026-12-09T17:51:14.555Z"
     },
     {
       "id": "primary:aurus:2r:49m2",
@@ -119,83 +119,10 @@
       "postedAt": null,
       "code": "1209",
       "firstSeenAt": "2026-11-09T12:47:12.547Z",
-      "lastSeenAt": "2026-12-08T15:24:54.173Z"
+      "lastSeenAt": "2026-12-09T17:51:14.628Z"
     }
   ],
   "newOnes": [],
-  "priceDrops": [
-    {
-      "listing": {
-        "id": "primary:satay:2r:63m2",
-        "market": "primary",
-        "source": "krisha",
-        "title": "ЖК Satay",
-        "url": "https://krisha.kz/complex/show/almaty/satay/",
-        "price": 37187500,
-        "pricePerM2": 595000,
-        "rooms": 2,
-        "areaM2": 62.5,
-        "floor": null,
-        "district": "Жетысуский",
-        "address": "Алматы, Жетысуский р-н, ул. Боткина, 14/2 (пересечение ул. Райымбека - Ауезова)",
-        "complexName": "ЖК Satay",
-        "developer": "ТОО Высотник",
-        "handoverDate": "Первая очередь - IV квартал 2022 г.Вторая очередь - II квартал 2026 г.",
-        "housingClass": "эконом",
-        "photos": [],
-        "description": null,
-        "postedAt": null,
-        "code": "1254",
-        "firstSeenAt": "2026-11-11T11:52:26.257Z",
-        "lastSeenAt": "2026-12-08T15:24:54.091Z",
-        "priceHistory": [
-          {
-            "oldPrice": 40625000,
-            "newPrice": 37187500,
-            "changedAt": "2026-12-08T15:24:54.089Z"
-          }
-        ]
-      },
-      "oldPrice": 40625000,
-      "newPrice": 37187500,
-      "pct": 8.461538461538462
-    },
-    {
-      "listing": {
-        "id": "primary:satay:3r:82m2",
-        "market": "primary",
-        "source": "krisha",
-        "title": "ЖК Satay",
-        "url": "https://krisha.kz/complex/show/almaty/satay/",
-        "price": 49028000,
-        "pricePerM2": 595000,
-        "rooms": 3,
-        "areaM2": 82.4,
-        "floor": null,
-        "district": "Жетысуский",
-        "address": "Алматы, Жетысуский р-н, ул. Боткина, 14/2 (пересечение ул. Райымбека - Ауезова)",
-        "complexName": "ЖК Satay",
-        "developer": "ТОО Высотник",
-        "handoverDate": "Первая очередь - IV квартал 2022 г.Вторая очередь - II квартал 2026 г.",
-        "housingClass": "эконом",
-        "photos": [],
-        "description": null,
-        "postedAt": null,
-        "code": "1255",
-        "firstSeenAt": "2026-11-11T11:52:26.259Z",
-        "lastSeenAt": "2026-12-08T15:24:54.094Z",
-        "priceHistory": [
-          {
-            "oldPrice": 51088000,
-            "newPrice": 49028000,
-            "changedAt": "2026-12-08T15:24:54.092Z"
-          }
-        ]
-      },
-      "oldPrice": 51088000,
-      "newPrice": 49028000,
-      "pct": 4.032258064516129
-    }
-  ],
+  "priceDrops": [],
   "sourceFailures": []
 }
