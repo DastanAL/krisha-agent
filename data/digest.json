@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T19:30:17.467Z",
+  "generatedAt": "2026-12-11T20:42:57.159Z",
   "topDeals": [
     {
       "id": "primary:mereke:1r:34m2",
@@ -23,7 +23,7 @@
       "postedAt": null,
       "code": "1085",
       "firstSeenAt": "2026-10-30T15:55:24.395Z",
-      "lastSeenAt": "2026-12-10T19:30:17.150Z"
+      "lastSeenAt": "2026-12-11T20:42:56.941Z"
     },
     {
       "id": "primary:mereke:1r:37m2",
@@ -47,31 +47,7 @@
       "postedAt": null,
       "code": "1086",
       "firstSeenAt": "2026-10-30T15:55:24.398Z",
-      "lastSeenAt": "2026-12-10T19:30:17.152Z"
-    },
-    {
-      "id": "primary:river-city:1r:40m2",
-      "market": "primary",
-      "source": "korter",
-      "title": "ЖК River City",
-      "url": "https://korter.kz/жк-river-city-алматы",
-      "price": 26102240,
-      "pricePerM2": 656000,
-      "rooms": 1,
-      "areaM2": 39.79,
-      "floor": null,
-      "district": "Ауэзовский",
-      "address": "набережная р. Большая Алматинка, ниже ул. Толе би",
-      "complexName": "ЖК River City",
-      "developer": "Qazaq Stroy",
-      "handoverDate": null,
-      "housingClass": "комфорт",
-      "photos": [],
-      "description": null,
-      "postedAt": null,
-      "code": "1247",
-      "firstSeenAt": "2026-11-09T12:47:12.587Z",
-      "lastSeenAt": "2026-12-10T19:30:17.282Z"
+      "lastSeenAt": "2026-12-11T20:42:56.942Z"
     },
     {
       "id": "primary:satay:1r:45m2",
@@ -95,7 +71,7 @@
       "postedAt": null,
       "code": "1253",
       "firstSeenAt": "2026-11-11T11:52:26.256Z",
-      "lastSeenAt": "2026-12-10T19:30:17.140Z"
+      "lastSeenAt": "2026-12-11T20:42:56.935Z"
     },
     {
       "id": "primary:aurus:2r:49m2",
@@ -119,7 +95,31 @@
       "postedAt": null,
       "code": "1209",
       "firstSeenAt": "2026-11-09T12:47:12.547Z",
-      "lastSeenAt": "2026-12-10T19:30:17.223Z"
+      "lastSeenAt": "2026-12-11T20:42:56.989Z"
+    },
+    {
+      "id": "primary:maxima-city:1r:33m2",
+      "market": "primary",
+      "source": "korter",
+      "title": "ЖК Maxima City",
+      "url": "https://korter.kz/жк-maxima-city-алматы",
+      "price": 22848000,
+      "pricePerM2": 700000,
+      "rooms": 1,
+      "areaM2": 32.64,
+      "floor": null,
+      "district": "Жетысуский",
+      "address": "просп. Райымбека, уч. 241",
+      "complexName": "ЖК Maxima City",
+      "developer": "KazSMU",
+      "handoverDate": "4 кв. 2024",
+      "housingClass": "IV класс (эконом)",
+      "photos": [],
+      "description": null,
+      "postedAt": null,
+      "code": "1205",
+      "firstSeenAt": "2026-11-09T12:47:12.543Z",
+      "lastSeenAt": "2026-12-11T20:42:56.985Z"
     }
   ],
   "newOnes": [],
