@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:57:38.815Z",
+  "generatedAt": "2026-12-18T10:31:27.378Z",
   "topDeals": [
     {
       "id": "primary:mereke:1r:34m2",
@@ -23,7 +23,7 @@
       "postedAt": null,
       "code": "1085",
       "firstSeenAt": "2026-10-30T15:55:24.395Z",
-      "lastSeenAt": "2026-12-17T10:57:38.616Z"
+      "lastSeenAt": "2026-12-18T10:31:27.099Z"
     },
     {
       "id": "primary:mereke:1r:37m2",
@@ -47,7 +47,7 @@
       "postedAt": null,
       "code": "1086",
       "firstSeenAt": "2026-10-30T15:55:24.398Z",
-      "lastSeenAt": "2026-12-17T10:57:38.617Z"
+      "lastSeenAt": "2026-12-18T10:31:27.100Z"
     },
     {
       "id": "primary:satay:1r:45m2",
@@ -71,7 +71,7 @@
       "postedAt": null,
       "code": "1253",
       "firstSeenAt": "2026-11-11T11:52:26.256Z",
-      "lastSeenAt": "2026-12-17T10:57:38.606Z"
+      "lastSeenAt": "2026-12-18T10:31:27.086Z"
     },
     {
       "id": "primary:aurus:2r:49m2",
@@ -95,7 +95,7 @@
       "postedAt": null,
       "code": "1209",
       "firstSeenAt": "2026-11-09T12:47:12.547Z",
-      "lastSeenAt": "2026-12-17T10:57:38.663Z"
+      "lastSeenAt": "2026-12-18T10:31:27.173Z"
     },
     {
       "id": "primary:maxima-city:1r:33m2",
@@ -119,7 +119,7 @@
       "postedAt": null,
       "code": "1205",
       "firstSeenAt": "2026-11-09T12:47:12.543Z",
-      "lastSeenAt": "2026-12-17T10:57:38.660Z"
+      "lastSeenAt": "2026-12-18T10:31:27.168Z"
     }
   ],
   "newOnes": [],
