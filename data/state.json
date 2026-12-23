@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T11:19:18.605Z",
+  "generatedAt": "2026-12-23T11:22:44.865Z",
   "codeSeq": 1262,
   "listings": {
     "primary:silver-hills:3r:108m2": {
@@ -241,7 +241,7 @@
       "postedAt": null,
       "code": "1010",
       "firstSeenAt": "2026-10-30T15:55:24.367Z",
-      "lastSeenAt": "2026-12-22T11:19:18.368Z"
+      "lastSeenAt": "2026-12-23T11:22:41.545Z"
     },
     "primary:taulan:2r:49m2": {
       "id": "primary:taulan:2r:49m2",
@@ -265,7 +265,7 @@
       "postedAt": null,
       "code": "1011",
       "firstSeenAt": "2026-10-30T15:55:24.367Z",
-      "lastSeenAt": "2026-12-22T11:19:18.370Z"
+      "lastSeenAt": "2026-12-23T11:22:41.547Z"
     },
     "primary:taulan:3r:74m2": {
       "id": "primary:taulan:3r:74m2",
@@ -289,7 +289,7 @@
       "postedAt": null,
       "code": "1012",
       "firstSeenAt": "2026-10-30T15:55:24.367Z",
-      "lastSeenAt": "2026-12-22T11:19:18.371Z"
+      "lastSeenAt": "2026-12-23T11:22:41.548Z"
     },
     "primary:vesper:2r:60m2": {
       "id": "primary:vesper:2r:60m2",
@@ -702,7 +702,7 @@
       "postedAt": null,
       "code": "1028",
       "firstSeenAt": "2026-10-30T15:55:24.372Z",
-      "lastSeenAt": "2026-12-22T11:19:18.387Z",
+      "lastSeenAt": "2026-12-23T11:22:41.569Z",
       "priceHistory": [
         {
           "oldPrice": 32665356,
@@ -1289,7 +1289,7 @@
       "postedAt": null,
       "code": "1051",
       "firstSeenAt": "2026-10-30T15:55:24.379Z",
-      "lastSeenAt": "2026-12-22T11:19:18.440Z",
+      "lastSeenAt": "2026-12-23T11:22:41.682Z",
       "priceHistory": [
         {
           "oldPrice": 50300000,
@@ -1912,7 +1912,7 @@
       "postedAt": null,
       "code": "1075",
       "firstSeenAt": "2026-10-30T15:55:24.387Z",
-      "lastSeenAt": "2026-12-22T11:19:18.365Z"
+      "lastSeenAt": "2026-12-23T11:22:41.541Z"
     },
     "primary:eco-park-alatau:2r:56m2": {
       "id": "primary:eco-park-alatau:2r:56m2",
@@ -1936,7 +1936,7 @@
       "postedAt": null,
       "code": "1076",
       "firstSeenAt": "2026-10-30T15:55:24.388Z",
-      "lastSeenAt": "2026-12-22T11:19:18.366Z"
+      "lastSeenAt": "2026-12-23T11:22:41.543Z"
     },
     "primary:eco-park-alatau:3r:70m2": {
       "id": "primary:eco-park-alatau:3r:70m2",
@@ -1960,7 +1960,7 @@
       "postedAt": null,
       "code": "1077",
       "firstSeenAt": "2026-10-30T15:55:24.388Z",
-      "lastSeenAt": "2026-12-22T11:19:18.367Z"
+      "lastSeenAt": "2026-12-23T11:22:41.544Z"
     },
     "primary:estet:3r:125m2": {
       "id": "primary:estet:3r:125m2",
@@ -2152,7 +2152,7 @@
       "postedAt": null,
       "code": "1085",
       "firstSeenAt": "2026-10-30T15:55:24.395Z",
-      "lastSeenAt": "2026-12-22T11:19:18.371Z"
+      "lastSeenAt": "2026-12-23T11:22:41.549Z"
     },
     "primary:mereke:1r:37m2": {
       "id": "primary:mereke:1r:37m2",
@@ -2176,7 +2176,7 @@
       "postedAt": null,
       "code": "1086",
       "firstSeenAt": "2026-10-30T15:55:24.398Z",
-      "lastSeenAt": "2026-12-22T11:19:18.372Z"
+      "lastSeenAt": "2026-12-23T11:22:41.550Z"
     },
     "primary:mereke:3r:84m2": {
       "id": "primary:mereke:3r:84m2",
@@ -2200,7 +2200,7 @@
       "postedAt": null,
       "code": "1087",
       "firstSeenAt": "2026-10-30T15:55:24.399Z",
-      "lastSeenAt": "2026-12-22T11:19:18.374Z"
+      "lastSeenAt": "2026-12-23T11:22:41.552Z"
     },
     "primary:palladium-бизнес:3r:106m2": {
       "id": "primary:palladium-бизнес:3r:106m2",
@@ -2320,7 +2320,7 @@
       "postedAt": null,
       "code": "1092",
       "firstSeenAt": "2026-10-30T15:55:24.402Z",
-      "lastSeenAt": "2026-12-22T11:19:18.375Z"
+      "lastSeenAt": "2026-12-23T11:22:41.553Z"
     },
     "primary:tumar:2r:46m2": {
       "id": "primary:tumar:2r:46m2",
@@ -2344,7 +2344,7 @@
       "postedAt": null,
       "code": "1093",
       "firstSeenAt": "2026-10-30T15:55:24.402Z",
-      "lastSeenAt": "2026-12-22T11:19:18.375Z"
+      "lastSeenAt": "2026-12-23T11:22:41.554Z"
     },
     "primary:tumar:3r:97m2": {
       "id": "primary:tumar:3r:97m2",
@@ -2368,7 +2368,7 @@
       "postedAt": null,
       "code": "1094",
       "firstSeenAt": "2026-10-30T15:55:24.402Z",
-      "lastSeenAt": "2026-12-22T11:19:18.376Z"
+      "lastSeenAt": "2026-12-23T11:22:41.555Z"
     },
     "primary:auezov-city:2r:66m2": {
       "id": "primary:auezov-city:2r:66m2",
@@ -2416,7 +2416,7 @@
       "postedAt": null,
       "code": "1096",
       "firstSeenAt": "2026-10-30T15:55:24.403Z",
-      "lastSeenAt": "2026-12-22T11:19:18.377Z"
+      "lastSeenAt": "2026-12-23T11:22:41.557Z"
     },
     "primary:arena-sunset:2r:52m2": {
       "id": "primary:arena-sunset:2r:52m2",
@@ -2440,7 +2440,7 @@
       "postedAt": null,
       "code": "1097",
       "firstSeenAt": "2026-10-30T15:55:24.404Z",
-      "lastSeenAt": "2026-12-22T11:19:18.378Z"
+      "lastSeenAt": "2026-12-23T11:22:41.558Z"
     },
     "primary:arena-sunset:3r:71m2": {
       "id": "primary:arena-sunset:3r:71m2",
@@ -2464,7 +2464,7 @@
       "postedAt": null,
       "code": "1098",
       "firstSeenAt": "2026-10-30T15:55:24.404Z",
-      "lastSeenAt": "2026-12-22T11:19:18.379Z"
+      "lastSeenAt": "2026-12-23T11:22:41.559Z"
     },
     "primary:rams-city:3r:76m2": {
       "id": "primary:rams-city:3r:76m2",
@@ -2800,7 +2800,7 @@
       "postedAt": null,
       "code": "1112",
       "firstSeenAt": "2026-10-30T15:55:24.413Z",
-      "lastSeenAt": "2026-12-22T11:19:18.380Z"
+      "lastSeenAt": "2026-12-23T11:22:41.561Z"
     },
     "primary:gate-city:2r:63m2": {
       "id": "primary:gate-city:2r:63m2",
@@ -2824,7 +2824,7 @@
       "postedAt": null,
       "code": "1113",
       "firstSeenAt": "2026-10-30T15:55:24.413Z",
-      "lastSeenAt": "2026-12-22T11:19:18.381Z"
+      "lastSeenAt": "2026-12-23T11:22:41.562Z"
     },
     "primary:gate-city:3r:85m2": {
       "id": "primary:gate-city:3r:85m2",
@@ -2848,7 +2848,7 @@
       "postedAt": null,
       "code": "1114",
       "firstSeenAt": "2026-10-30T15:55:24.414Z",
-      "lastSeenAt": "2026-12-22T11:19:18.382Z"
+      "lastSeenAt": "2026-12-23T11:22:41.563Z"
     },
     "primary:metropole:3r:119m2": {
       "id": "primary:metropole:3r:119m2",
@@ -3064,7 +3064,7 @@
       "postedAt": null,
       "code": "1123",
       "firstSeenAt": "2026-10-30T15:55:24.419Z",
-      "lastSeenAt": "2026-12-22T11:19:18.383Z"
+      "lastSeenAt": "2026-12-23T11:22:41.564Z"
     },
     "primary:altyn-city:2r:64m2": {
       "id": "primary:altyn-city:2r:64m2",
@@ -3088,7 +3088,7 @@
       "postedAt": null,
       "code": "1124",
       "firstSeenAt": "2026-10-30T15:55:24.419Z",
-      "lastSeenAt": "2026-12-22T11:19:18.384Z"
+      "lastSeenAt": "2026-12-23T11:22:41.566Z"
     },
     "primary:altyn-city:3r:82m2": {
       "id": "primary:altyn-city:3r:82m2",
@@ -3112,7 +3112,7 @@
       "postedAt": null,
       "code": "1125",
       "firstSeenAt": "2026-10-30T15:55:24.420Z",
-      "lastSeenAt": "2026-12-22T11:19:18.385Z"
+      "lastSeenAt": "2026-12-23T11:22:41.567Z"
     },
     "primary:горное-солнце:2r:76m2": {
       "id": "primary:горное-солнце:2r:76m2",
@@ -3256,7 +3256,7 @@
       "postedAt": null,
       "code": "1131",
       "firstSeenAt": "2026-10-30T15:55:24.423Z",
-      "lastSeenAt": "2026-12-22T11:19:18.388Z"
+      "lastSeenAt": "2026-12-23T11:22:41.571Z"
     },
     "primary:munar-tau:2r:68m2": {
       "id": "primary:munar-tau:2r:68m2",
@@ -3376,7 +3376,7 @@
       "postedAt": null,
       "code": "1136",
       "firstSeenAt": "2026-10-30T15:55:24.426Z",
-      "lastSeenAt": "2026-12-22T11:19:18.389Z"
+      "lastSeenAt": "2026-12-23T11:22:41.572Z"
     },
     "primary:аккент:1r:41m2": {
       "id": "primary:аккент:1r:41m2",
@@ -3400,7 +3400,7 @@
       "postedAt": null,
       "code": "1137",
       "firstSeenAt": "2026-10-30T15:55:24.427Z",
-      "lastSeenAt": "2026-12-22T11:19:18.390Z"
+      "lastSeenAt": "2026-12-23T11:22:41.574Z"
     },
     "primary:аккент:2r:47m2": {
       "id": "primary:аккент:2r:47m2",
@@ -3424,7 +3424,7 @@
       "postedAt": null,
       "code": "1138",
       "firstSeenAt": "2026-10-30T15:55:24.427Z",
-      "lastSeenAt": "2026-12-22T11:19:18.391Z"
+      "lastSeenAt": "2026-12-23T11:22:41.576Z"
     },
     "primary:аккент:3r:77m2": {
       "id": "primary:аккент:3r:77m2",
@@ -3448,7 +3448,7 @@
       "postedAt": null,
       "code": "1139",
       "firstSeenAt": "2026-10-30T15:55:24.428Z",
-      "lastSeenAt": "2026-12-22T11:19:18.392Z"
+      "lastSeenAt": "2026-12-23T11:22:41.577Z"
     },
     "primary:esentai-city-villas:xr:620m2": {
       "id": "primary:esentai-city-villas:xr:620m2",
@@ -4103,7 +4103,7 @@
       "postedAt": null,
       "code": "1163",
       "firstSeenAt": "2026-11-07T11:05:40.060Z",
-      "lastSeenAt": "2026-12-22T11:19:18.436Z",
+      "lastSeenAt": "2026-12-23T11:22:41.677Z",
       "priceHistory": [
         {
           "oldPrice": 19000000,
@@ -4134,7 +4134,7 @@
       "postedAt": null,
       "code": "1164",
       "firstSeenAt": "2026-11-07T11:05:40.069Z",
-      "lastSeenAt": "2026-12-22T11:19:18.437Z",
+      "lastSeenAt": "2026-12-23T11:22:41.678Z",
       "priceHistory": [
         {
           "oldPrice": 25500000,
@@ -4340,7 +4340,7 @@
       "postedAt": null,
       "code": "1172",
       "firstSeenAt": "2026-11-07T11:05:40.082Z",
-      "lastSeenAt": "2026-12-22T11:19:18.451Z",
+      "lastSeenAt": "2026-12-23T11:22:41.698Z",
       "priceHistory": [
         {
           "oldPrice": 31500000,
@@ -4395,7 +4395,7 @@
       "postedAt": null,
       "code": "1174",
       "firstSeenAt": "2026-11-07T11:05:40.084Z",
-      "lastSeenAt": "2026-12-22T11:19:18.453Z",
+      "lastSeenAt": "2026-12-23T11:22:41.700Z",
       "priceHistory": [
         {
           "oldPrice": 53600000,
@@ -4474,7 +4474,7 @@
       "postedAt": null,
       "code": "1176",
       "firstSeenAt": "2026-11-07T11:05:40.094Z",
-      "lastSeenAt": "2026-12-22T11:19:18.418Z",
+      "lastSeenAt": "2026-12-23T11:22:41.653Z",
       "priceHistory": [
         {
           "oldPrice": 31800000,
@@ -4608,7 +4608,7 @@
       "postedAt": null,
       "code": "1173",
       "firstSeenAt": "2026-11-07T11:05:40.083Z",
-      "lastSeenAt": "2026-12-22T11:19:18.452Z"
+      "lastSeenAt": "2026-12-23T11:22:41.699Z"
     },
     "primary:parasat-2:1r:41m2": {
       "id": "primary:parasat-2:1r:41m2",
@@ -4632,7 +4632,7 @@
       "postedAt": null,
       "code": "1027",
       "firstSeenAt": "2026-10-30T15:55:24.371Z",
-      "lastSeenAt": "2026-12-22T11:19:18.386Z"
+      "lastSeenAt": "2026-12-23T11:22:41.568Z"
     },
     "primary:ырысты:2r:49m2": {
       "id": "primary:ырысты:2r:49m2",
@@ -4656,7 +4656,7 @@
       "postedAt": null,
       "code": "1181",
       "firstSeenAt": "2026-11-09T12:47:12.526Z",
-      "lastSeenAt": "2026-12-22T11:19:18.393Z"
+      "lastSeenAt": "2026-12-23T11:22:41.578Z"
     },
     "primary:nomad-city:1r:41m2": {
       "id": "primary:nomad-city:1r:41m2",
@@ -4680,7 +4680,7 @@
       "postedAt": null,
       "code": "1182",
       "firstSeenAt": "2026-11-09T12:47:12.527Z",
-      "lastSeenAt": "2026-12-22T11:19:18.394Z"
+      "lastSeenAt": "2026-12-23T11:22:41.579Z"
     },
     "primary:nomad-city:2r:55m2": {
       "id": "primary:nomad-city:2r:55m2",
@@ -4704,7 +4704,7 @@
       "postedAt": null,
       "code": "1183",
       "firstSeenAt": "2026-11-09T12:47:12.528Z",
-      "lastSeenAt": "2026-12-22T11:19:18.395Z"
+      "lastSeenAt": "2026-12-23T11:22:41.581Z"
     },
     "primary:nomad-city:3r:90m2": {
       "id": "primary:nomad-city:3r:90m2",
@@ -4728,7 +4728,7 @@
       "postedAt": null,
       "code": "1184",
       "firstSeenAt": "2026-11-09T12:47:12.528Z",
-      "lastSeenAt": "2026-12-22T11:19:18.396Z"
+      "lastSeenAt": "2026-12-23T11:22:41.582Z"
     },
     "primary:мжк-каспий:1r:26m2": {
       "id": "primary:мжк-каспий:1r:26m2",
@@ -4752,7 +4752,7 @@
       "postedAt": null,
       "code": "1185",
       "firstSeenAt": "2026-11-09T12:47:12.529Z",
-      "lastSeenAt": "2026-12-22T11:19:18.396Z"
+      "lastSeenAt": "2026-12-23T11:22:41.584Z"
     },
     "primary:мжк-каспий:1r:33m2": {
       "id": "primary:мжк-каспий:1r:33m2",
@@ -4776,7 +4776,7 @@
       "postedAt": null,
       "code": "1186",
       "firstSeenAt": "2026-11-09T12:47:12.530Z",
-      "lastSeenAt": "2026-12-22T11:19:18.397Z"
+      "lastSeenAt": "2026-12-23T11:22:41.585Z"
     },
     "primary:мжк-каспий:2r:55m2": {
       "id": "primary:мжк-каспий:2r:55m2",
@@ -4800,7 +4800,7 @@
       "postedAt": null,
       "code": "1187",
       "firstSeenAt": "2026-11-09T12:47:12.530Z",
-      "lastSeenAt": "2026-12-22T11:19:18.398Z"
+      "lastSeenAt": "2026-12-23T11:22:41.587Z"
     },
     "primary:аспан-сити-2-0:1r:45m2": {
       "id": "primary:аспан-сити-2-0:1r:45m2",
@@ -4824,7 +4824,7 @@
       "postedAt": null,
       "code": "1188",
       "firstSeenAt": "2026-11-09T12:47:12.531Z",
-      "lastSeenAt": "2026-12-22T11:19:18.399Z"
+      "lastSeenAt": "2026-12-23T11:22:41.588Z"
     },
     "primary:аспан-сити-2-0:2r:55m2": {
       "id": "primary:аспан-сити-2-0:2r:55m2",
@@ -4848,7 +4848,7 @@
       "postedAt": null,
       "code": "1189",
       "firstSeenAt": "2026-11-09T12:47:12.532Z",
-      "lastSeenAt": "2026-12-22T11:19:18.400Z"
+      "lastSeenAt": "2026-12-23T11:22:41.589Z"
     },
     "primary:аспан-сити-2-0:3r:70m2": {
       "id": "primary:аспан-сити-2-0:3r:70m2",
@@ -4872,7 +4872,7 @@
       "postedAt": null,
       "code": "1190",
       "firstSeenAt": "2026-11-09T12:47:12.533Z",
-      "lastSeenAt": "2026-12-22T11:19:18.401Z"
+      "lastSeenAt": "2026-12-23T11:22:41.590Z"
     },
     "primary:arena-park:1r:29m2": {
       "id": "primary:arena-park:1r:29m2",
@@ -4992,7 +4992,7 @@
       "postedAt": null,
       "code": "1195",
       "firstSeenAt": "2026-11-09T12:47:12.536Z",
-      "lastSeenAt": "2026-12-22T11:19:18.402Z"
+      "lastSeenAt": "2026-12-23T11:22:41.591Z"
     },
     "primary:kamenka-park:3r:67m2": {
       "id": "primary:kamenka-park:3r:67m2",
@@ -5016,7 +5016,7 @@
       "postedAt": null,
       "code": "1196",
       "firstSeenAt": "2026-11-09T12:47:12.537Z",
-      "lastSeenAt": "2026-12-22T11:19:18.403Z"
+      "lastSeenAt": "2026-12-23T11:22:41.593Z"
     },
     "primary:kamila:xr:30m2": {
       "id": "primary:kamila:xr:30m2",
@@ -5040,7 +5040,7 @@
       "postedAt": null,
       "code": "1197",
       "firstSeenAt": "2026-11-09T12:47:12.537Z",
-      "lastSeenAt": "2026-12-22T11:19:18.404Z"
+      "lastSeenAt": "2026-12-23T11:22:41.594Z"
     },
     "primary:kamila:1r:33m2": {
       "id": "primary:kamila:1r:33m2",
@@ -5064,7 +5064,7 @@
       "postedAt": null,
       "code": "1198",
       "firstSeenAt": "2026-11-09T12:47:12.538Z",
-      "lastSeenAt": "2026-12-22T11:19:18.405Z"
+      "lastSeenAt": "2026-12-23T11:22:41.596Z"
     },
     "primary:kamila:2r:70m2": {
       "id": "primary:kamila:2r:70m2",
@@ -5088,7 +5088,7 @@
       "postedAt": null,
       "code": "1199",
       "firstSeenAt": "2026-11-09T12:47:12.539Z",
-      "lastSeenAt": "2026-12-22T11:19:18.406Z"
+      "lastSeenAt": "2026-12-23T11:22:41.597Z"
     },
     "primary:buta-fenomen:1r:47m2": {
       "id": "primary:buta-fenomen:1r:47m2",
@@ -5112,7 +5112,7 @@
       "postedAt": null,
       "code": "1200",
       "firstSeenAt": "2026-11-09T12:47:12.540Z",
-      "lastSeenAt": "2026-12-22T11:19:18.407Z"
+      "lastSeenAt": "2026-12-23T11:22:41.598Z"
     },
     "primary:buta-fenomen:2r:52m2": {
       "id": "primary:buta-fenomen:2r:52m2",
@@ -5136,7 +5136,7 @@
       "postedAt": null,
       "code": "1201",
       "firstSeenAt": "2026-11-09T12:47:12.540Z",
-      "lastSeenAt": "2026-12-22T11:19:18.408Z"
+      "lastSeenAt": "2026-12-23T11:22:41.599Z"
     },
     "primary:magnit-alatau:1r:34m2": {
       "id": "primary:magnit-alatau:1r:34m2",
@@ -5160,7 +5160,7 @@
       "postedAt": null,
       "code": "1202",
       "firstSeenAt": "2026-11-09T12:47:12.541Z",
-      "lastSeenAt": "2026-12-22T11:19:18.409Z"
+      "lastSeenAt": "2026-12-23T11:22:41.600Z"
     },
     "primary:magnit-alatau:2r:49m2": {
       "id": "primary:magnit-alatau:2r:49m2",
@@ -5184,7 +5184,7 @@
       "postedAt": null,
       "code": "1203",
       "firstSeenAt": "2026-11-09T12:47:12.542Z",
-      "lastSeenAt": "2026-12-22T11:19:18.410Z"
+      "lastSeenAt": "2026-12-23T11:22:41.602Z"
     },
     "primary:magnit-alatau:3r:86m2": {
       "id": "primary:magnit-alatau:3r:86m2",
@@ -5208,7 +5208,7 @@
       "postedAt": null,
       "code": "1204",
       "firstSeenAt": "2026-11-09T12:47:12.543Z",
-      "lastSeenAt": "2026-12-22T11:19:18.411Z"
+      "lastSeenAt": "2026-12-23T11:22:41.603Z"
     },
     "primary:maxima-city:1r:33m2": {
       "id": "primary:maxima-city:1r:33m2",
@@ -5232,7 +5232,7 @@
       "postedAt": null,
       "code": "1205",
       "firstSeenAt": "2026-11-09T12:47:12.543Z",
-      "lastSeenAt": "2026-12-22T11:19:18.412Z"
+      "lastSeenAt": "2026-12-23T11:22:41.604Z"
     },
     "primary:maxima-city:2r:50m2": {
       "id": "primary:maxima-city:2r:50m2",
@@ -5256,7 +5256,7 @@
       "postedAt": null,
       "code": "1206",
       "firstSeenAt": "2026-11-09T12:47:12.544Z",
-      "lastSeenAt": "2026-12-22T11:19:18.412Z"
+      "lastSeenAt": "2026-12-23T11:22:41.606Z"
     },
     "primary:maxima-city:3r:63m2": {
       "id": "primary:maxima-city:3r:63m2",
@@ -5280,7 +5280,7 @@
       "postedAt": null,
       "code": "1207",
       "firstSeenAt": "2026-11-09T12:47:12.545Z",
-      "lastSeenAt": "2026-12-22T11:19:18.413Z"
+      "lastSeenAt": "2026-12-23T11:22:41.646Z"
     },
     "primary:aurus:1r:41m2": {
       "id": "primary:aurus:1r:41m2",
@@ -5304,7 +5304,7 @@
       "postedAt": null,
       "code": "1208",
       "firstSeenAt": "2026-11-09T12:47:12.546Z",
-      "lastSeenAt": "2026-12-22T11:19:18.414Z"
+      "lastSeenAt": "2026-12-23T11:22:41.648Z"
     },
     "primary:aurus:2r:49m2": {
       "id": "primary:aurus:2r:49m2",
@@ -5328,7 +5328,7 @@
       "postedAt": null,
       "code": "1209",
       "firstSeenAt": "2026-11-09T12:47:12.547Z",
-      "lastSeenAt": "2026-12-22T11:19:18.415Z"
+      "lastSeenAt": "2026-12-23T11:22:41.649Z"
     },
     "primary:aurus:3r:68m2": {
       "id": "primary:aurus:3r:68m2",
@@ -5352,7 +5352,7 @@
       "postedAt": null,
       "code": "1210",
       "firstSeenAt": "2026-11-09T12:47:12.548Z",
-      "lastSeenAt": "2026-12-22T11:19:18.416Z"
+      "lastSeenAt": "2026-12-23T11:22:41.650Z"
     },
     "primary:nurly-dala-2:1r:35m2": {
       "id": "primary:nurly-dala-2:1r:35m2",
@@ -5376,7 +5376,7 @@
       "postedAt": null,
       "code": "1211",
       "firstSeenAt": "2026-11-09T12:47:12.548Z",
-      "lastSeenAt": "2026-12-22T11:19:18.417Z"
+      "lastSeenAt": "2026-12-23T11:22:41.651Z"
     },
     "primary:nurly-dala-2:3r:53m2": {
       "id": "primary:nurly-dala-2:3r:53m2",
@@ -5400,7 +5400,7 @@
       "postedAt": null,
       "code": "1212",
       "firstSeenAt": "2026-11-09T12:47:12.551Z",
-      "lastSeenAt": "2026-12-22T11:19:18.419Z"
+      "lastSeenAt": "2026-12-23T11:22:41.655Z"
     },
     "primary:turan:1r:43m2": {
       "id": "primary:turan:1r:43m2",
@@ -5424,7 +5424,7 @@
       "postedAt": null,
       "code": "1213",
       "firstSeenAt": "2026-11-09T12:47:12.551Z",
-      "lastSeenAt": "2026-12-22T11:19:18.420Z"
+      "lastSeenAt": "2026-12-23T11:22:41.656Z"
     },
     "primary:turan:2r:59m2": {
       "id": "primary:turan:2r:59m2",
@@ -5448,7 +5448,7 @@
       "postedAt": null,
       "code": "1214",
       "firstSeenAt": "2026-11-09T12:47:12.552Z",
-      "lastSeenAt": "2026-12-22T11:19:18.421Z"
+      "lastSeenAt": "2026-12-23T11:22:41.657Z"
     },
     "primary:turan:3r:77m2": {
       "id": "primary:turan:3r:77m2",
@@ -5472,7 +5472,7 @@
       "postedAt": null,
       "code": "1215",
       "firstSeenAt": "2026-11-09T12:47:12.553Z",
-      "lastSeenAt": "2026-12-22T11:19:18.422Z"
+      "lastSeenAt": "2026-12-23T11:22:41.658Z"
     },
     "primary:arena-city-sport:1r:28m2": {
       "id": "primary:arena-city-sport:1r:28m2",
@@ -5592,7 +5592,7 @@
       "postedAt": null,
       "code": "1220",
       "firstSeenAt": "2026-11-09T12:47:12.557Z",
-      "lastSeenAt": "2026-12-22T11:19:18.423Z"
+      "lastSeenAt": "2026-12-23T11:22:41.659Z"
     },
     "primary:arena-city-life:2r:45m2": {
       "id": "primary:arena-city-life:2r:45m2",
@@ -5616,7 +5616,7 @@
       "postedAt": null,
       "code": "1221",
       "firstSeenAt": "2026-11-09T12:47:12.558Z",
-      "lastSeenAt": "2026-12-22T11:19:18.424Z"
+      "lastSeenAt": "2026-12-23T11:22:41.660Z"
     },
     "primary:arena-city-life:3r:65m2": {
       "id": "primary:arena-city-life:3r:65m2",
@@ -5640,7 +5640,7 @@
       "postedAt": null,
       "code": "1222",
       "firstSeenAt": "2026-11-09T12:47:12.559Z",
-      "lastSeenAt": "2026-12-22T11:19:18.425Z"
+      "lastSeenAt": "2026-12-23T11:22:41.661Z"
     },
     "primary:arena-city-life:4r:119m2": {
       "id": "primary:arena-city-life:4r:119m2",
@@ -5664,7 +5664,7 @@
       "postedAt": null,
       "code": "1223",
       "firstSeenAt": "2026-11-09T12:47:12.560Z",
-      "lastSeenAt": "2026-12-22T11:19:18.426Z"
+      "lastSeenAt": "2026-12-23T11:22:41.663Z"
     },
     "primary:dream-city-eco:1r:28m2": {
       "id": "primary:dream-city-eco:1r:28m2",
@@ -5688,7 +5688,7 @@
       "postedAt": null,
       "code": "1224",
       "firstSeenAt": "2026-11-09T12:47:12.561Z",
-      "lastSeenAt": "2026-12-22T11:19:18.427Z"
+      "lastSeenAt": "2026-12-23T11:22:41.664Z"
     },
     "primary:dream-city-eco:2r:45m2": {
       "id": "primary:dream-city-eco:2r:45m2",
@@ -5712,7 +5712,7 @@
       "postedAt": null,
       "code": "1225",
       "firstSeenAt": "2026-11-09T12:47:12.562Z",
-      "lastSeenAt": "2026-12-22T11:19:18.427Z"
+      "lastSeenAt": "2026-12-23T11:22:41.665Z"
     },
     "primary:dream-city-eco:3r:66m2": {
       "id": "primary:dream-city-eco:3r:66m2",
@@ -5736,7 +5736,7 @@
       "postedAt": null,
       "code": "1226",
       "firstSeenAt": "2026-11-09T12:47:12.563Z",
-      "lastSeenAt": "2026-12-22T11:19:18.428Z"
+      "lastSeenAt": "2026-12-23T11:22:41.667Z"
     },
     "primary:dream-city-eco:4r:93m2": {
       "id": "primary:dream-city-eco:4r:93m2",
@@ -5760,7 +5760,7 @@
       "postedAt": null,
       "code": "1227",
       "firstSeenAt": "2026-11-09T12:47:12.564Z",
-      "lastSeenAt": "2026-12-22T11:19:18.429Z"
+      "lastSeenAt": "2026-12-23T11:22:41.668Z"
     },
     "primary:асыл-я:1r:40m2": {
       "id": "primary:асыл-я:1r:40m2",
@@ -5808,7 +5808,7 @@
       "postedAt": null,
       "code": "1229",
       "firstSeenAt": "2026-11-09T12:47:12.565Z",
-      "lastSeenAt": "2026-12-22T11:19:18.430Z"
+      "lastSeenAt": "2026-12-23T11:22:41.669Z"
     },
     "primary:qamqor-qala:2r:43m2": {
       "id": "primary:qamqor-qala:2r:43m2",
@@ -5832,7 +5832,7 @@
       "postedAt": null,
       "code": "1230",
       "firstSeenAt": "2026-11-09T12:47:12.566Z",
-      "lastSeenAt": "2026-12-22T11:19:18.431Z"
+      "lastSeenAt": "2026-12-23T11:22:41.670Z"
     },
     "primary:qamqor-qala:3r:62m2": {
       "id": "primary:qamqor-qala:3r:62m2",
@@ -5856,7 +5856,7 @@
       "postedAt": null,
       "code": "1231",
       "firstSeenAt": "2026-11-09T12:47:12.567Z",
-      "lastSeenAt": "2026-12-22T11:19:18.432Z"
+      "lastSeenAt": "2026-12-23T11:22:41.671Z"
     },
     "primary:qamqor-qala:4r:93m2": {
       "id": "primary:qamqor-qala:4r:93m2",
@@ -5880,7 +5880,7 @@
       "postedAt": null,
       "code": "1232",
       "firstSeenAt": "2026-11-09T12:47:12.568Z",
-      "lastSeenAt": "2026-12-22T11:19:18.433Z"
+      "lastSeenAt": "2026-12-23T11:22:41.673Z"
     },
     "primary:buta-mirai:1r:39m2": {
       "id": "primary:buta-mirai:1r:39m2",
@@ -5904,7 +5904,7 @@
       "postedAt": null,
       "code": "1233",
       "firstSeenAt": "2026-11-09T12:47:12.569Z",
-      "lastSeenAt": "2026-12-22T11:19:18.434Z"
+      "lastSeenAt": "2026-12-23T11:22:41.675Z"
     },
     "primary:buta-mirai:2r:45m2": {
       "id": "primary:buta-mirai:2r:45m2",
@@ -5928,7 +5928,7 @@
       "postedAt": null,
       "code": "1234",
       "firstSeenAt": "2026-11-09T12:47:12.570Z",
-      "lastSeenAt": "2026-12-22T11:19:18.435Z"
+      "lastSeenAt": "2026-12-23T11:22:41.676Z"
     },
     "primary:dastur:1r:30m2": {
       "id": "primary:dastur:1r:30m2",
@@ -5952,7 +5952,7 @@
       "postedAt": null,
       "code": "1235",
       "firstSeenAt": "2026-11-09T12:47:12.574Z",
-      "lastSeenAt": "2026-12-22T11:19:18.438Z"
+      "lastSeenAt": "2026-12-23T11:22:41.679Z"
     },
     "primary:dastur:2r:45m2": {
       "id": "primary:dastur:2r:45m2",
@@ -5976,7 +5976,7 @@
       "postedAt": null,
       "code": "1050",
       "firstSeenAt": "2026-10-30T15:55:24.379Z",
-      "lastSeenAt": "2026-12-22T11:19:18.439Z"
+      "lastSeenAt": "2026-12-23T11:22:41.681Z"
     },
     "primary:dastur:4r:127m2": {
       "id": "primary:dastur:4r:127m2",
@@ -6000,7 +6000,7 @@
       "postedAt": null,
       "code": "1236",
       "firstSeenAt": "2026-11-09T12:47:12.578Z",
-      "lastSeenAt": "2026-12-22T11:19:18.441Z"
+      "lastSeenAt": "2026-12-23T11:22:41.684Z"
     },
     "primary:dream-city-art:1r:30m2": {
       "id": "primary:dream-city-art:1r:30m2",
@@ -6024,7 +6024,7 @@
       "postedAt": null,
       "code": "1237",
       "firstSeenAt": "2026-11-09T12:47:12.578Z",
-      "lastSeenAt": "2026-12-22T11:19:18.442Z"
+      "lastSeenAt": "2026-12-23T11:22:41.685Z"
     },
     "primary:dream-city-art:2r:38m2": {
       "id": "primary:dream-city-art:2r:38m2",
@@ -6048,7 +6048,7 @@
       "postedAt": null,
       "code": "1238",
       "firstSeenAt": "2026-11-09T12:47:12.579Z",
-      "lastSeenAt": "2026-12-22T11:19:18.443Z"
+      "lastSeenAt": "2026-12-23T11:22:41.686Z"
     },
     "primary:dream-city-art:3r:64m2": {
       "id": "primary:dream-city-art:3r:64m2",
@@ -6072,7 +6072,7 @@
       "postedAt": null,
       "code": "1239",
       "firstSeenAt": "2026-11-09T12:47:12.580Z",
-      "lastSeenAt": "2026-12-22T11:19:18.444Z"
+      "lastSeenAt": "2026-12-23T11:22:41.687Z"
     },
     "primary:dream-city-art:4r:80m2": {
       "id": "primary:dream-city-art:4r:80m2",
@@ -6096,7 +6096,7 @@
       "postedAt": null,
       "code": "1240",
       "firstSeenAt": "2026-11-09T12:47:12.581Z",
-      "lastSeenAt": "2026-12-22T11:19:18.445Z"
+      "lastSeenAt": "2026-12-23T11:22:41.689Z"
     },
     "primary:история:1r:59m2": {
       "id": "primary:история:1r:59m2",
@@ -6120,7 +6120,7 @@
       "postedAt": null,
       "code": "1241",
       "firstSeenAt": "2026-11-09T12:47:12.582Z",
-      "lastSeenAt": "2026-12-22T11:19:18.445Z"
+      "lastSeenAt": "2026-12-23T11:22:41.690Z"
     },
     "primary:история:2r:74m2": {
       "id": "primary:история:2r:74m2",
@@ -6144,7 +6144,7 @@
       "postedAt": null,
       "code": "1242",
       "firstSeenAt": "2026-11-09T12:47:12.583Z",
-      "lastSeenAt": "2026-12-22T11:19:18.446Z"
+      "lastSeenAt": "2026-12-23T11:22:41.691Z"
     },
     "primary:история:3r:83m2": {
       "id": "primary:история:3r:83m2",
@@ -6168,7 +6168,7 @@
       "postedAt": null,
       "code": "1243",
       "firstSeenAt": "2026-11-09T12:47:12.584Z",
-      "lastSeenAt": "2026-12-22T11:19:18.447Z"
+      "lastSeenAt": "2026-12-23T11:22:41.693Z"
     },
     "primary:altai-city:1r:36m2": {
       "id": "primary:altai-city:1r:36m2",
@@ -6192,7 +6192,7 @@
       "postedAt": null,
       "code": "1244",
       "firstSeenAt": "2026-11-09T12:47:12.584Z",
-      "lastSeenAt": "2026-12-22T11:19:18.448Z"
+      "lastSeenAt": "2026-12-23T11:22:41.694Z"
     },
     "primary:altai-city:2r:45m2": {
       "id": "primary:altai-city:2r:45m2",
@@ -6216,7 +6216,7 @@
       "postedAt": null,
       "code": "1245",
       "firstSeenAt": "2026-11-09T12:47:12.585Z",
-      "lastSeenAt": "2026-12-22T11:19:18.449Z"
+      "lastSeenAt": "2026-12-23T11:22:41.695Z"
     },
     "primary:altai-city:3r:76m2": {
       "id": "primary:altai-city:3r:76m2",
@@ -6240,7 +6240,7 @@
       "postedAt": null,
       "code": "1246",
       "firstSeenAt": "2026-11-09T12:47:12.586Z",
-      "lastSeenAt": "2026-12-22T11:19:18.450Z"
+      "lastSeenAt": "2026-12-23T11:22:41.697Z"
     },
     "primary:river-city:1r:40m2": {
       "id": "primary:river-city:1r:40m2",
@@ -6288,7 +6288,7 @@
       "postedAt": null,
       "code": "1248",
       "firstSeenAt": "2026-11-09T12:47:12.588Z",
-      "lastSeenAt": "2026-12-22T11:19:18.454Z"
+      "lastSeenAt": "2026-12-23T11:22:41.702Z"
     },
     "primary:arena-city-balance:2r:41m2": {
       "id": "primary:arena-city-balance:2r:41m2",
@@ -6312,7 +6312,7 @@
       "postedAt": null,
       "code": "1249",
       "firstSeenAt": "2026-11-09T12:47:12.589Z",
-      "lastSeenAt": "2026-12-22T11:19:18.455Z"
+      "lastSeenAt": "2026-12-23T11:22:41.704Z"
     },
     "primary:arena-city-balance:3r:53m2": {
       "id": "primary:arena-city-balance:3r:53m2",
@@ -6336,7 +6336,7 @@
       "postedAt": null,
       "code": "1250",
       "firstSeenAt": "2026-11-09T12:47:12.590Z",
-      "lastSeenAt": "2026-12-22T11:19:18.456Z"
+      "lastSeenAt": "2026-12-23T11:22:41.705Z"
     },
     "primary:arena-city-balance:4r:94m2": {
       "id": "primary:arena-city-balance:4r:94m2",
@@ -6360,7 +6360,7 @@
       "postedAt": null,
       "code": "1251",
       "firstSeenAt": "2026-11-09T12:47:12.591Z",
-      "lastSeenAt": "2026-12-22T11:19:18.457Z"
+      "lastSeenAt": "2026-12-23T11:22:41.706Z"
     },
     "primary:satpaev:2r:56m2": {
       "id": "primary:satpaev:2r:56m2",
@@ -6408,7 +6408,7 @@
       "postedAt": null,
       "code": "1253",
       "firstSeenAt": "2026-11-11T11:52:26.256Z",
-      "lastSeenAt": "2026-12-22T11:19:18.362Z"
+      "lastSeenAt": "2026-12-23T11:22:41.537Z"
     },
     "primary:satay:2r:63m2": {
       "id": "primary:satay:2r:63m2",
@@ -6432,7 +6432,7 @@
       "postedAt": null,
       "code": "1254",
       "firstSeenAt": "2026-11-11T11:52:26.257Z",
-      "lastSeenAt": "2026-12-22T11:19:18.363Z",
+      "lastSeenAt": "2026-12-23T11:22:41.539Z",
       "priceHistory": [
         {
           "oldPrice": 40625000,
@@ -6468,7 +6468,7 @@
       "postedAt": null,
       "code": "1255",
       "firstSeenAt": "2026-11-11T11:52:26.259Z",
-      "lastSeenAt": "2026-12-22T11:19:18.364Z",
+      "lastSeenAt": "2026-12-23T11:22:41.540Z",
       "priceHistory": [
         {
           "oldPrice": 51088000,
@@ -6555,8 +6555,8 @@
       "source": "krisha",
       "title": "ЖК Maxima City",
       "url": "https://krisha.kz/complex/show/almaty/maximacity/",
-      "price": 20776694,
-      "pricePerM2": 610720,
+      "price": 18711000,
+      "pricePerM2": 550000,
       "rooms": 1,
       "areaM2": 34.02,
       "floor": null,
@@ -6564,14 +6564,21 @@
       "address": "Алматы, Жетысуский р-н, пр. Райымбека уч. 241",
       "complexName": "ЖК Maxima City",
       "developer": "KazSMU",
-      "handoverDate": "Первая очередь - III квартал 2025 г.Вторая очередь - IV квартал 2025 г.",
+      "handoverDate": "Первая очередь - III квартал 2025 г.Вторая очередь - IV квартал 2025 г.Третья очередь - I квартал 2027 г.",
       "housingClass": "комфорт",
       "photos": [],
       "description": null,
       "postedAt": null,
       "code": "1259",
       "firstSeenAt": "2026-12-21T11:43:48.804Z",
-      "lastSeenAt": "2026-12-22T11:19:18.356Z"
+      "lastSeenAt": "2026-12-23T11:22:41.530Z",
+      "priceHistory": [
+        {
+          "oldPrice": 20776694,
+          "newPrice": 18711000,
+          "changedAt": "2026-12-23T11:22:41.528Z"
+        }
+      ]
     },
     "primary:maxima-city:2r:52m2": {
       "id": "primary:maxima-city:2r:52m2",
@@ -6579,8 +6586,8 @@
       "source": "krisha",
       "title": "ЖК Maxima City",
       "url": "https://krisha.kz/complex/show/almaty/maximacity/",
-      "price": 31350176,
-      "pricePerM2": 598400,
+      "price": 28552550,
+      "pricePerM2": 545000,
       "rooms": 2,
       "areaM2": 52.39,
       "floor": null,
@@ -6588,14 +6595,21 @@
       "address": "Алматы, Жетысуский р-н, пр. Райымбека уч. 241",
       "complexName": "ЖК Maxima City",
       "developer": "KazSMU",
-      "handoverDate": "Первая очередь - III квартал 2025 г.Вторая очередь - IV квартал 2025 г.",
+      "handoverDate": "Первая очередь - III квартал 2025 г.Вторая очередь - IV квартал 2025 г.Третья очередь - I квартал 2027 г.",
       "housingClass": "комфорт",
       "photos": [],
       "description": null,
       "postedAt": null,
       "code": "1260",
       "firstSeenAt": "2026-12-21T11:43:48.806Z",
-      "lastSeenAt": "2026-12-22T11:19:18.358Z"
+      "lastSeenAt": "2026-12-23T11:22:41.533Z",
+      "priceHistory": [
+        {
+          "oldPrice": 31350176,
+          "newPrice": 28552550,
+          "changedAt": "2026-12-23T11:22:41.531Z"
+        }
+      ]
     },
     "primary:maxima-city:2r:59m2": {
       "id": "primary:maxima-city:2r:59m2",
@@ -6627,8 +6641,8 @@
       "source": "krisha",
       "title": "ЖК Maxima City",
       "url": "https://krisha.kz/complex/show/almaty/maximacity/",
-      "price": 39291040,
-      "pricePerM2": 592000,
+      "price": 35839800,
+      "pricePerM2": 540000,
       "rooms": 3,
       "areaM2": 66.37,
       "floor": null,
@@ -6636,14 +6650,21 @@
       "address": "Алматы, Жетысуский р-н, пр. Райымбека уч. 241",
       "complexName": "ЖК Maxima City",
       "developer": "KazSMU",
-      "handoverDate": "Первая очередь - III квартал 2025 г.Вторая очередь - IV квартал 2025 г.",
+      "handoverDate": "Первая очередь - III квартал 2025 г.Вторая очередь - IV квартал 2025 г.Третья очередь - I квартал 2027 г.",
       "housingClass": "комфорт",
       "photos": [],
       "description": null,
       "postedAt": null,
       "code": "1262",
       "firstSeenAt": "2026-12-21T11:43:48.809Z",
-      "lastSeenAt": "2026-12-22T11:19:18.361Z"
+      "lastSeenAt": "2026-12-23T11:22:41.536Z",
+      "priceHistory": [
+        {
+          "oldPrice": 39291040,
+          "newPrice": 35839800,
+          "changedAt": "2026-12-23T11:22:41.535Z"
+        }
+      ]
     }
   }
 }
