@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:22:44.864Z",
+  "generatedAt": "2026-12-24T11:22:18.051Z",
   "topDeals": [
     {
       "id": "primary:maxima-city:2r:52m2",
@@ -16,14 +16,14 @@
       "address": "Алматы, Жетысуский р-н, пр. Райымбека уч. 241",
       "complexName": "ЖК Maxima City",
       "developer": "KazSMU",
-      "handoverDate": "Первая очередь - III квартал 2025 г.Вторая очередь - IV квартал 2025 г.Третья очередь - I квартал 2027 г.",
+      "handoverDate": "Первая очередь - III квартал 2025 г.Вторая очередь - IV квартал 2025 г.Третья очередь - IV квартал 2027 г.",
       "housingClass": "комфорт",
       "photos": [],
       "description": null,
       "postedAt": null,
       "code": "1260",
       "firstSeenAt": "2026-12-21T11:43:48.806Z",
-      "lastSeenAt": "2026-12-23T11:22:41.533Z",
+      "lastSeenAt": "2026-12-24T11:22:16.690Z",
       "priceHistory": [
         {
           "oldPrice": 31350176,
@@ -47,14 +47,14 @@
       "address": "Алматы, Жетысуский р-н, пр. Райымбека уч. 241",
       "complexName": "ЖК Maxima City",
       "developer": "KazSMU",
-      "handoverDate": "Первая очередь - III квартал 2025 г.Вторая очередь - IV квартал 2025 г.Третья очередь - I квартал 2027 г.",
+      "handoverDate": "Первая очередь - III квартал 2025 г.Вторая очередь - IV квартал 2025 г.Третья очередь - IV квартал 2027 г.",
       "housingClass": "комфорт",
       "photos": [],
       "description": null,
       "postedAt": null,
       "code": "1259",
       "firstSeenAt": "2026-12-21T11:43:48.804Z",
-      "lastSeenAt": "2026-12-23T11:22:41.530Z",
+      "lastSeenAt": "2026-12-24T11:22:16.688Z",
       "priceHistory": [
         {
           "oldPrice": 20776694,
@@ -85,7 +85,7 @@
       "postedAt": null,
       "code": "1085",
       "firstSeenAt": "2026-10-30T15:55:24.395Z",
-      "lastSeenAt": "2026-12-23T11:22:41.549Z"
+      "lastSeenAt": "2026-12-24T11:22:16.817Z"
     },
     {
       "id": "primary:mereke:1r:37m2",
@@ -109,7 +109,7 @@
       "postedAt": null,
       "code": "1086",
       "firstSeenAt": "2026-10-30T15:55:24.398Z",
-      "lastSeenAt": "2026-12-23T11:22:41.550Z"
+      "lastSeenAt": "2026-12-24T11:22:16.819Z"
     },
     {
       "id": "primary:satay:1r:45m2",
@@ -133,119 +133,10 @@
       "postedAt": null,
       "code": "1253",
       "firstSeenAt": "2026-11-11T11:52:26.256Z",
-      "lastSeenAt": "2026-12-23T11:22:41.537Z"
+      "lastSeenAt": "2026-12-24T11:22:16.693Z"
     }
   ],
   "newOnes": [],
-  "priceDrops": [
-    {
-      "listing": {
-        "id": "primary:maxima-city:1r:34m2",
-        "market": "primary",
-        "source": "krisha",
-        "title": "ЖК Maxima City",
-        "url": "https://krisha.kz/complex/show/almaty/maximacity/",
-        "price": 18711000,
-        "pricePerM2": 550000,
-        "rooms": 1,
-        "areaM2": 34.02,
-        "floor": null,
-        "district": "Жетысуский",
-        "address": "Алматы, Жетысуский р-н, пр. Райымбека уч. 241",
-        "complexName": "ЖК Maxima City",
-        "developer": "KazSMU",
-        "handoverDate": "Первая очередь - III квартал 2025 г.Вторая очередь - IV квартал 2025 г.Третья очередь - I квартал 2027 г.",
-        "housingClass": "комфорт",
-        "photos": [],
-        "description": null,
-        "postedAt": null,
-        "code": "1259",
-        "firstSeenAt": "2026-12-21T11:43:48.804Z",
-        "lastSeenAt": "2026-12-23T11:22:41.530Z",
-        "priceHistory": [
-          {
-            "oldPrice": 20776694,
-            "newPrice": 18711000,
-            "changedAt": "2026-12-23T11:22:41.528Z"
-          }
-        ]
-      },
-      "oldPrice": 20776694,
-      "newPrice": 18711000,
-      "pct": 9.942361378571587
-    },
-    {
-      "listing": {
-        "id": "primary:maxima-city:2r:52m2",
-        "market": "primary",
-        "source": "krisha",
-        "title": "ЖК Maxima City",
-        "url": "https://krisha.kz/complex/show/almaty/maximacity/",
-        "price": 28552550,
-        "pricePerM2": 545000,
-        "rooms": 2,
-        "areaM2": 52.39,
-        "floor": null,
-        "district": "Жетысуский",
-        "address": "Алматы, Жетысуский р-н, пр. Райымбека уч. 241",
-        "complexName": "ЖК Maxima City",
-        "developer": "KazSMU",
-        "handoverDate": "Первая очередь - III квартал 2025 г.Вторая очередь - IV квартал 2025 г.Третья очередь - I квартал 2027 г.",
-        "housingClass": "комфорт",
-        "photos": [],
-        "description": null,
-        "postedAt": null,
-        "code": "1260",
-        "firstSeenAt": "2026-12-21T11:43:48.806Z",
-        "lastSeenAt": "2026-12-23T11:22:41.533Z",
-        "priceHistory": [
-          {
-            "oldPrice": 31350176,
-            "newPrice": 28552550,
-            "changedAt": "2026-12-23T11:22:41.531Z"
-          }
-        ]
-      },
-      "oldPrice": 31350176,
-      "newPrice": 28552550,
-      "pct": 8.92379679144385
-    },
-    {
-      "listing": {
-        "id": "primary:maxima-city:3r:66m2",
-        "market": "primary",
-        "source": "krisha",
-        "title": "ЖК Maxima City",
-        "url": "https://krisha.kz/complex/show/almaty/maximacity/",
-        "price": 35839800,
-        "pricePerM2": 540000,
-        "rooms": 3,
-        "areaM2": 66.37,
-        "floor": null,
-        "district": "Жетысуский",
-        "address": "Алматы, Жетысуский р-н, пр. Райымбека уч. 241",
-        "complexName": "ЖК Maxima City",
-        "developer": "KazSMU",
-        "handoverDate": "Первая очередь - III квартал 2025 г.Вторая очередь - IV квартал 2025 г.Третья очередь - I квартал 2027 г.",
-        "housingClass": "комфорт",
-        "photos": [],
-        "description": null,
-        "postedAt": null,
-        "code": "1262",
-        "firstSeenAt": "2026-12-21T11:43:48.809Z",
-        "lastSeenAt": "2026-12-23T11:22:41.536Z",
-        "priceHistory": [
-          {
-            "oldPrice": 39291040,
-            "newPrice": 35839800,
-            "changedAt": "2026-12-23T11:22:41.535Z"
-          }
-        ]
-      },
-      "oldPrice": 39291040,
-      "newPrice": 35839800,
-      "pct": 8.783783783783784
-    }
-  ],
+  "priceDrops": [],
   "sourceFailures": []
 }
