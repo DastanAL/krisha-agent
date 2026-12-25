@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:22:18.051Z",
+  "generatedAt": "2026-12-25T11:30:59.892Z",
   "topDeals": [
     {
       "id": "primary:maxima-city:2r:52m2",
@@ -23,7 +23,7 @@
       "postedAt": null,
       "code": "1260",
       "firstSeenAt": "2026-12-21T11:43:48.806Z",
-      "lastSeenAt": "2026-12-24T11:22:16.690Z",
+      "lastSeenAt": "2026-12-25T11:30:59.562Z",
       "priceHistory": [
         {
           "oldPrice": 31350176,
@@ -54,7 +54,7 @@
       "postedAt": null,
       "code": "1259",
       "firstSeenAt": "2026-12-21T11:43:48.804Z",
-      "lastSeenAt": "2026-12-24T11:22:16.688Z",
+      "lastSeenAt": "2026-12-25T11:30:59.559Z",
       "priceHistory": [
         {
           "oldPrice": 20776694,
@@ -85,7 +85,7 @@
       "postedAt": null,
       "code": "1085",
       "firstSeenAt": "2026-10-30T15:55:24.395Z",
-      "lastSeenAt": "2026-12-24T11:22:16.817Z"
+      "lastSeenAt": "2026-12-25T11:30:59.578Z"
     },
     {
       "id": "primary:mereke:1r:37m2",
@@ -109,7 +109,7 @@
       "postedAt": null,
       "code": "1086",
       "firstSeenAt": "2026-10-30T15:55:24.398Z",
-      "lastSeenAt": "2026-12-24T11:22:16.819Z"
+      "lastSeenAt": "2026-12-25T11:30:59.579Z"
     },
     {
       "id": "primary:satay:1r:45m2",
@@ -133,7 +133,7 @@
       "postedAt": null,
       "code": "1253",
       "firstSeenAt": "2026-11-11T11:52:26.256Z",
-      "lastSeenAt": "2026-12-24T11:22:16.693Z"
+      "lastSeenAt": "2026-12-25T11:30:59.565Z"
     }
   ],
   "newOnes": [],
