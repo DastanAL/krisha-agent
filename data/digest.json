@@ -1,68 +1,6 @@
 {
-  "generatedAt": "2026-12-27T11:05:56.375Z",
+  "generatedAt": "2026-12-28T13:00:01.606Z",
   "topDeals": [
-    {
-      "id": "primary:maxima-city:2r:52m2",
-      "market": "primary",
-      "source": "krisha",
-      "title": "ЖК Maxima City",
-      "url": "https://krisha.kz/complex/show/almaty/maximacity/",
-      "price": 28552550,
-      "pricePerM2": 545000,
-      "rooms": 2,
-      "areaM2": 52.39,
-      "floor": null,
-      "district": "Жетысуский",
-      "address": "Алматы, Жетысуский р-н, пр. Райымбека уч. 241",
-      "complexName": "ЖК Maxima City",
-      "developer": "KazSMU",
-      "handoverDate": "Первая очередь - III квартал 2025 г.Вторая очередь - IV квартал 2025 г.Третья очередь - IV квартал 2027 г.",
-      "housingClass": "комфорт",
-      "photos": [],
-      "description": null,
-      "postedAt": null,
-      "code": "1260",
-      "firstSeenAt": "2026-12-21T11:43:48.806Z",
-      "lastSeenAt": "2026-12-27T11:05:56.146Z",
-      "priceHistory": [
-        {
-          "oldPrice": 31350176,
-          "newPrice": 28552550,
-          "changedAt": "2026-12-23T11:22:41.531Z"
-        }
-      ]
-    },
-    {
-      "id": "primary:maxima-city:1r:34m2",
-      "market": "primary",
-      "source": "krisha",
-      "title": "ЖК Maxima City",
-      "url": "https://krisha.kz/complex/show/almaty/maximacity/",
-      "price": 18711000,
-      "pricePerM2": 550000,
-      "rooms": 1,
-      "areaM2": 34.02,
-      "floor": null,
-      "district": "Жетысуский",
-      "address": "Алматы, Жетысуский р-н, пр. Райымбека уч. 241",
-      "complexName": "ЖК Maxima City",
-      "developer": "KazSMU",
-      "handoverDate": "Первая очередь - III квартал 2025 г.Вторая очередь - IV квартал 2025 г.Третья очередь - IV квартал 2027 г.",
-      "housingClass": "комфорт",
-      "photos": [],
-      "description": null,
-      "postedAt": null,
-      "code": "1259",
-      "firstSeenAt": "2026-12-21T11:43:48.804Z",
-      "lastSeenAt": "2026-12-27T11:05:56.144Z",
-      "priceHistory": [
-        {
-          "oldPrice": 20776694,
-          "newPrice": 18711000,
-          "changedAt": "2026-12-23T11:22:41.528Z"
-        }
-      ]
-    },
     {
       "id": "primary:mereke:1r:34m2",
       "market": "primary",
@@ -85,7 +23,7 @@
       "postedAt": null,
       "code": "1085",
       "firstSeenAt": "2026-10-30T15:55:24.395Z",
-      "lastSeenAt": "2026-12-27T11:05:56.158Z"
+      "lastSeenAt": "2026-12-28T13:00:01.289Z"
     },
     {
       "id": "primary:mereke:1r:37m2",
@@ -109,34 +47,84 @@
       "postedAt": null,
       "code": "1086",
       "firstSeenAt": "2026-10-30T15:55:24.398Z",
-      "lastSeenAt": "2026-12-27T11:05:56.159Z"
+      "lastSeenAt": "2026-12-28T13:00:01.290Z"
     },
     {
-      "id": "primary:satay:1r:45m2",
+      "id": "primary:aurus:2r:49m2",
       "market": "primary",
-      "source": "krisha",
-      "title": "ЖК Satay",
-      "url": "https://krisha.kz/complex/show/almaty/satay/",
-      "price": 30328000,
+      "source": "korter",
+      "title": "ЖК Aurus",
+      "url": "https://korter.kz/жк-aurus-алматы",
+      "price": 33456000,
       "pricePerM2": 680000,
-      "rooms": 1,
-      "areaM2": 44.6,
+      "rooms": 2,
+      "areaM2": 49.2,
       "floor": null,
-      "district": "Жетысуский",
-      "address": "Алматы, Жетысуский р-н, ул. Боткина, 14/2 (пересечение ул. Райымбека - Ауезова)",
-      "complexName": "ЖК Satay",
-      "developer": "ТОО Высотник",
-      "handoverDate": "Первая очередь - IV квартал 2022 г.Вторая очередь - II квартал 2026 г.",
-      "housingClass": "эконом",
+      "district": "Алмалинский",
+      "address": "ул. Кабанбай батыра, 252",
+      "complexName": "ЖК Aurus",
+      "developer": "Continent Qurylys",
+      "handoverDate": "2 кв. 2023",
+      "housingClass": "III класс (комфорт)",
       "photos": [],
       "description": null,
       "postedAt": null,
-      "code": "1253",
-      "firstSeenAt": "2026-11-11T11:52:26.256Z",
-      "lastSeenAt": "2026-12-27T11:05:56.148Z"
+      "code": "1209",
+      "firstSeenAt": "2026-11-09T12:47:12.547Z",
+      "lastSeenAt": "2026-12-28T13:00:01.360Z"
+    },
+    {
+      "id": "primary:maxima-city:1r:33m2",
+      "market": "primary",
+      "source": "korter",
+      "title": "ЖК Maxima City",
+      "url": "https://korter.kz/жк-maxima-city-алматы",
+      "price": 22848000,
+      "pricePerM2": 700000,
+      "rooms": 1,
+      "areaM2": 32.64,
+      "floor": null,
+      "district": "Жетысуский",
+      "address": "просп. Райымбека, уч. 241",
+      "complexName": "ЖК Maxima City",
+      "developer": "KazSMU",
+      "handoverDate": "4 кв. 2024",
+      "housingClass": "IV класс (эконом)",
+      "photos": [],
+      "description": null,
+      "postedAt": null,
+      "code": "1205",
+      "firstSeenAt": "2026-11-09T12:47:12.543Z",
+      "lastSeenAt": "2026-12-28T13:00:01.354Z"
+    },
+    {
+      "id": "primary:maxima-city:2r:50m2",
+      "market": "primary",
+      "source": "korter",
+      "title": "ЖК Maxima City",
+      "url": "https://korter.kz/жк-maxima-city-алматы",
+      "price": 34818000,
+      "pricePerM2": 700000,
+      "rooms": 2,
+      "areaM2": 49.74,
+      "floor": null,
+      "district": "Жетысуский",
+      "address": "просп. Райымбека, уч. 241",
+      "complexName": "ЖК Maxima City",
+      "developer": "KazSMU",
+      "handoverDate": "4 кв. 2024",
+      "housingClass": "IV класс (эконом)",
+      "photos": [],
+      "description": null,
+      "postedAt": null,
+      "code": "1206",
+      "firstSeenAt": "2026-11-09T12:47:12.544Z",
+      "lastSeenAt": "2026-12-28T13:00:01.356Z"
     }
   ],
   "newOnes": [],
   "priceDrops": [],
-  "sourceFailures": []
+  "sourceFailures": [
+    "krishaPrimary"
+  ]
 }
