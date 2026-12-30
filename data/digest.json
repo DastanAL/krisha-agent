@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:16:24.958Z",
+  "generatedAt": "2026-12-30T11:46:09.830Z",
   "topDeals": [
     {
       "id": "primary:maxima-city:2r:52m2",
@@ -23,7 +23,7 @@
       "postedAt": null,
       "code": "1260",
       "firstSeenAt": "2026-12-21T11:43:48.806Z",
-      "lastSeenAt": "2026-12-29T12:16:24.701Z",
+      "lastSeenAt": "2026-12-30T11:46:09.525Z",
       "priceHistory": [
         {
           "oldPrice": 31350176,
@@ -54,7 +54,7 @@
       "postedAt": null,
       "code": "1259",
       "firstSeenAt": "2026-12-21T11:43:48.804Z",
-      "lastSeenAt": "2026-12-29T12:16:24.700Z",
+      "lastSeenAt": "2026-12-30T11:46:09.523Z",
       "priceHistory": [
         {
           "oldPrice": 20776694,
@@ -85,7 +85,7 @@
       "postedAt": null,
       "code": "1085",
       "firstSeenAt": "2026-10-30T15:55:24.395Z",
-      "lastSeenAt": "2026-12-29T12:16:24.715Z"
+      "lastSeenAt": "2026-12-30T11:46:09.538Z"
     },
     {
       "id": "primary:mereke:1r:37m2",
@@ -109,7 +109,7 @@
       "postedAt": null,
       "code": "1086",
       "firstSeenAt": "2026-10-30T15:55:24.398Z",
-      "lastSeenAt": "2026-12-29T12:16:24.717Z"
+      "lastSeenAt": "2026-12-30T11:46:09.540Z"
     },
     {
       "id": "primary:satay:1r:45m2",
@@ -133,60 +133,10 @@
       "postedAt": null,
       "code": "1253",
       "firstSeenAt": "2026-11-11T11:52:26.256Z",
-      "lastSeenAt": "2026-12-29T12:16:24.704Z"
+      "lastSeenAt": "2026-12-30T11:46:09.527Z"
     }
   ],
   "newOnes": [],
-  "priceDrops": [
-    {
-      "listing": {
-        "id": "primary:auezov-city-pro:3r:72m2",
-        "market": "primary",
-        "source": "krisha",
-        "title": "ЖК Auezov City Pro",
-        "url": "https://krisha.kz/complex/show/almaty/auezovcitypro/",
-        "price": 53600000,
-        "pricePerM2": 749650,
-        "rooms": 3,
-        "areaM2": 71.5,
-        "floor": null,
-        "district": "Алмалинский",
-        "address": "Алматы, Алмалинский р-н, ул. Райымбека, 210/27",
-        "complexName": "ЖК Auezov City Pro",
-        "developer": "BAZIS–А",
-        "handoverDate": "III квартал 2027 г.",
-        "housingClass": "комфорт",
-        "photos": [],
-        "description": null,
-        "postedAt": null,
-        "sources": [
-          "krisha",
-          "korter"
-        ],
-        "urls": [
-          "https://krisha.kz/complex/show/almaty/auezovcitypro/",
-          "https://korter.kz/жк-auezov-city-pro-алматы"
-        ],
-        "code": "1174",
-        "firstSeenAt": "2026-11-07T11:05:40.084Z",
-        "lastSeenAt": "2026-12-29T12:16:24.699Z",
-        "priceHistory": [
-          {
-            "oldPrice": 53600000,
-            "newPrice": 53625000,
-            "changedAt": "2026-11-16T12:39:24.042Z"
-          },
-          {
-            "oldPrice": 53625000,
-            "newPrice": 53600000,
-            "changedAt": "2026-12-29T12:16:24.697Z"
-          }
-        ]
-      },
-      "oldPrice": 53625000,
-      "newPrice": 53600000,
-      "pct": 0.046620046620046623
-    }
-  ],
+  "priceDrops": [],
   "sourceFailures": []
 }
